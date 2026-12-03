@@ -1,7 +1,12 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Data%20Scientist&fontSize=40&fontAlignY=35&animation=fadeIn" />
+</p>
+<p align='center'>
+  
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!+I'm+pragnesh+%F0%9F%91%8B" alt="Typing SVG" />
 </a>
-
+</p>
 <p align="center">
   <em>AI/ML & Data Science Enthusiast • SwiftUI Explorer</em>
 </p>
