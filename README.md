@@ -1,4 +1,6 @@
-<h1 align="center">Hey there, I'm Pragnesh 👋</h1>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!+I'm+pragnesh+%F0%9F%91%8B" alt="Typing SVG" />
+</a>
 
 <p align="center">
   <em>AI/ML & Data Science Enthusiast • SwiftUI Explorer</em>
@@ -16,6 +18,8 @@
   </a>
 </p>
 
+---
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 ---
 
 ### 🧠 About Me
